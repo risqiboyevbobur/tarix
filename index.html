@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aholi Daromadi & Bandlik — Magazin Layout</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+
+    <!-- LEFT STICKY COLUMN -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="logo">UZ <span>Progress</span></div>
+        <p class="sub">Aholi daromadi & bandlikni ta'minlash — mustaqil ish</p>
+      </div>
+
+      <nav class="side-nav">
+        <a href="#intro" class="active">Kirish</a>
+        <a href="#problem">Muammolar</a>
+        <a href="#stats">Statistika</a>
+        <a href="#programs">Dasturlar</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#conclusion">Xulosa</a>
+      </nav>
+
+      <div class="progress-wrap">
+        <div class="progress-label">Presentation</div>
+        <div class="progress" id="readingProgress"><span></span></div>
+      </div>
+
+      <div class="cta">
+        <button id="printBtn">Print / Export PDF</button>
+      </div>
+    </aside>
+
+    <!-- RIGHT CONTENT -->
+    <main class="content">
+
+      <!-- HERO / SPLIT IMAGE -->
+      <section id="intro" class="panel hero-split">
+        <div class="hero-left">
+          <h1>Mavzu: O‘zbekistonda aholi daromadini oshirish va bandlikni ta’minlash</h1>
+          <p class="lead">
+           O‘zbekiston bugun juda shiddat bilan o‘zgarayotgan davlat. Yangi ish o‘rinlari ochilyapti, iqtisodiyot yangicha nafas olyapti, lekin baribir bir savol hammani qiziqtiradi: “Qanday qilib aholi daromadini oshirish va barqaror bandlik yaratish mumkin?” <br>
+           Bugungi kunda O‘zbekiston iqtisodiyotining asosiy vazifasi — odamlar nafaqat ish topishi, balki o‘z potensialini ko‘rsatishi, malaka oshirishi va munosib darajada daromad olishi uchun sharoit yaratish. Ya’ni gap faqat bandlikda emas, baliki, sifatli bandlikda: yaxshi haq to‘lanadigan, barqaror, kelajagi bor ish o‘rinlarida.
+<br>
+Shu mavzu atrofida biz O‘zbekistonning hozirgi holatini, mavjud muammolarni, ularni hal qilish bo‘yicha yangi strategiyalar va istiqbollarni ko‘rib chiqamiz. Maqsad — mamlakatning iqtisodiy o‘sishi qayerdan boshlanadi, qanday davom etadi va oddiy odamlarning hayotiga qanday real ta’sir qiladi — shuni tushuntirib berish.
+          </p>
+          <div class="hero-actions">
+            <a href="#problem" class="btn">Boshlash</a>
+            <a href="#stats" class="btn ghost">Statistika</a>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div class="collage">
+            <img src="https://avatars.mds.yandex.net/i?id=0f0801e816a463b7f121473390b83041_l-4615094-images-thumbs&n=13" alt="city">
+            <img src="https://media.licdn.com/dms/image/v2/D4E12AQFNmhdU_vwvBA/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1700463773473?e=2147483647&v=beta&t=wU6xj90iDR0KqnxSYJZ7LR2fMyJP2oS-DT5q09N3xWU" alt="startup" class="small">
+            <img src="https://avatars.mds.yandex.net/i?id=5d7d263a9b56c1f6f4774b255ea9af13_l-5363193-images-thumbs&n=13" alt="agro" class="small2">
+          </div>
+        </div>
+      </section>
+
+      <!-- PROBLEM SECTION -->
+      <section id="problem" class="panel">
+        <h2>Asosiy muammolar va kontekst</h2>
+        <p>
+          O‘zbekistonda — shahar va qishloq o‘rtasida katta tafovutlar bor. 
+          Odamlar o‘z hududida ish topolmay, shaharlarga yoki chet elga ko‘chib ketmoqda. 
+          Bu muammo faqat ish yo‘qligidan emas balki: ko‘nikma, kapital va bozor aloqalari ham yetishmaydi.
+        </p>
+        <br>
+
+        <div class="flip-cards">
+          <article class="flip">
+            <div class="front">
+              <h3>Ishsizlik</h3>
+              <p>Hududiy ish o‘rinlari yetishmasligi — migrantlar va xunuk iqtisodiy oqibatlar.</p>
+            </div>
+            <div class="back">
+              <p>Qisqasi: mahalliy sanoatni rivojlantirish va kooperatsiyalar — eng tez yechim. Misol: agro-klasterlar.</p>
+            </div>
+          </article>
+
+          <article class="flip">
+            <div class="front">
+              <h3>Malakaviy ta'limning kuchsizligi</h3>
+              <p>Yoshlar va qayta tayyorlanayotgan xodimlar zamonaviy texnologiyalarni bilmaydi.</p>
+            </div>
+            <div class="back">
+              <p>Mahalliy kasb-markazlar va partnerliklar orqali tajriba asosida qayta tayyorlashga yordam beradi.</p>
+            </div>
+          </article>
+
+          <article class="flip">
+            <div class="front">
+              <h3>Kapital va bozor</h3>
+              <p>Kichik tadbirkorlar bozor va moliyalashtirishga chiqishda qiynaladilar.</p>
+            </div>
+            <div class="back">
+              <p>Kafolatlangan kreditlar/subsidiyalar, grant va inkubatsiya — yangi ish o‘rinlari manbai boladi.</p>
+            </div>
+          </article>
+        </div>
+
+      </section>
+
+      <!-- STATS SECTION -->
+      <section id="stats" class="panel dark">
+        <h2>Statistika</h2>
+
+        <p class="explain">
+O‘zbekiston mehnat bozori oxirgi yillarda sezilarli tarkibiy o‘zgarishlarni boshdan kechirmoqda. Raqamlar shuni ko‘rsatadiki, iqtisodiyotning barqaror o‘sishi uchun nafaqat yangi ish o‘rinlari yaratish, balki mavjud ishchi kuchining malakasini oshirish ham ustuvor vazifaga aylangan. 2024 yil bo‘yicha mehnat bozori indikatorlari — xodimlar qoniqishi, raqamli ko‘nikmalar darajasi, tarmoq eksporti, startap faoliyati va qayta tayyorlash jarayonlari — mamlakatda bandlik siyosatini modernizatsiya qilish jarayoni jadallashganini tasdiqlaydi. Quyidagi statistik ma’lumotlar ushbu jarayonning asosiy yo‘nalishlarini aniq ifodalaydi.        </p>
+
+        <div class="stats-row">
+          <div class="stat">
+            <div class="circle" data-percent="72"><span>72%</span></div>
+            <h4>Ishchilar qoniqishi</h4>
+            <p>2024 so‘roviga ko‘ra: ishchi xavfsizligi va ta’lim yetishmasligi.</p>
+          </div>
+
+          <div class="stat">
+            <div class="circle" data-percent="58"><span>58%</span></div>
+            <h4>SMART-mahorat yetarli</h4>
+            <p>IT va raqamli ko‘nikmalar 58% o‘rinda.</p>
+          </div>
+
+          <div class="stat">
+            <div class="circle" data-percent="85"><span>85%</span></div>
+            <h4>Qishloq xo‘jaligi eksport</h4>
+            <p>Agro mahsulotlarda eksport salohiyati oshdi — bu bandlikni yaratadi.</p>
+          </div>
+        </div>
+
+        <div class="cards-large">
+          <div class="info-card">
+            <h3>Yangi ish o‘rinlari: 560k</h3>
+            <p>2024 yilda ro‘yhatga olingan ish o‘rinlari va kichik biznesning hissasi.</p>
+          </div>
+          <div class="info-card">
+            <h3>Startap grantlari: 1,200</h3>
+            <p>IT Park va mahalliy inkubatorlar tomonidan berilgan grantlar soni.</p>
+          </div>
+          <div class="info-card">
+            <h3>Qayta tayyorlangan: 45k</h3>
+            <p>Kasb-markazlar orqali qayta tayyorlangan xodimlar soni (2024).</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROGRAMS -->
+      <section id="programs" class="panel">
+        <h2>Amaliy yechimlar</h2>
+
+        <ol class="program-list">
+          <li>
+            <h4>1. Mahalliy kooperatsiyalarni kuchaytirish</h4>
+            <p>Hududiy klasterlarni tashkil etish — agrokombinatlar, tekstil va qurilish bo‘limlari orqali daromadlarni mahalliylashtirish.</p>
+          </li>
+          <li>
+            <h4>2. Kasb-mahorat markazlarini kengaytirish</h4>
+            <p>Texnik va raqamli kurslar, amaliy mashg‘ulotlar, ish joyida o‘qitish — yoshlarning ishga moslashuvini tezlashtiradi.</p>
+          </li>
+          <li>
+            <h4>3. Startap va mikrofinanslarni qo‘llab-quvvatlash</h4>
+            <p>Grantlar, mikro-kredit va bozor aloqalarini yaratish — kichik biznesni o‘sishiga yordam beradi.</p>
+          </li>
+        </ol>
+
+        <div class="gallery">
+          <figure><img src="https://avatars.mds.yandex.net/i?id=9a7c26f78cfd68ac4ac1ce75760594f0_l-5234162-images-thumbs&n=13" alt=""><figcaption>Zavod va ishlab chiqarish</figcaption></figure>
+          <figure><img src="https://yuz.uz/file/news/e18ce561285e7e5ad6eea8aed13b3229.jpg" alt=""><figcaption>Startap inkubator</figcaption></figure>
+          <figure><img src="https://yuz.uz/file/news/14823e4c36ae86ab3a94e1656b8281e2.jpg" alt=""><figcaption>Kasb-markaz</figcaption></figure>
+        </div>
+      </section>
+
+      <!-- TIMELINE -->
+      <section id="timeline" class="panel dark">
+        <h2>Timeline — Qanday bosqichlar amalga oshirilgan/oshirilmoqda?</h2>
+        <div class="timeline">
+
+    <!-- 2020–2023: Tayyorlov bosqichi -->
+    <div class="t-item">
+      <span class="year">2020–2023</span>
+      <p>
+        Pandemiya davrida aholini qo‘llab-quvvatlash paketlari joriy qilindi; oilaviy tadbirkorlik va yoshlar bandligi dasturlari yo‘lga qo‘yildi.
+        Qishloq xo‘jaligi va sanoatni modernizatsiya qilish bo‘yicha pilot loyihalar boshlanib, IT Park va kasb-hunar markazlari faoliyati kengaydi.
+      </p>
+    </div>
+
+    <!-- 2024 -->
+    <div class="t-item">
+      <span class="year">2024</span>
+      <p>
+        Mahalliy ishlab chiqarishni qo‘llab-quvvatlash paketlari taqdim etildi; pilot hududlarda agroklaster va kooperatsiya tizimlari sinov tariqasida ishga tushirildi.
+        Kasb-markazlari pilot loyihalari faoliyat boshladi, startaplarga davlat kafolati ostida qo‘llab-quvvatlash paketlari taqdim etildi.
+      </p>
+    </div>
+
+    <!-- 2025 -->
+    <div class="t-item">
+      <span class="year">2025</span>
+      <p>
+        Startap grantlari va inkubatsiya dasturlari kengaytirildi; barcha viloyatlarda yagona kasb-markazlari tarmog‘i ishga tushirildi.
+        Qishloq xo‘jaligi mahsulotlarini qayta ishlash va logistika tizimlari institutatsion tarzda shakllantirildi, eksportni qo‘llab-quvvatlash mexanizmlari yo‘lga qo‘yildi.
+      </p>
+    </div>
+
+    <!-- 2026–2028 -->
+    <div class="t-item">
+      <span class="year">2026–2028</span>
+      <p>
+        Sanoat va qishloq xo‘jaligi klasterlari kengaytiriladi; eksport geografiyasi Markaziy Osiyo, Turkiya, Koreya va Yaqin Sharq bozorlarini qamrab oladi.
+        Bandlik siyosati bo‘yicha dualistik va modulli ta’lim tizimi joriy etilib, yuqori malakali ishchi kuchi tayyorlanadi.
+      </p>
+    </div>
+
+    <!-- 2030 -->
+    <div class="t-item">
+      <span class="year">2030</span>
+      <p>
+        Barqaror iqtisodiy o‘sish va sifatli ish o‘rinlari yaratish va aholi daromadi sezilarli darajaga oshirish.
+        Mahalliy innovatsion startaplar va agro-sanoat klasterlari mamlakatning eksport salohiyatini mustahkamlaydi.
+      </p>
+    </div>
+
+  </div>
+      </section>
+
+      <!-- CONCLUSION -->
+      <section id="conclusion" class="panel">
+  <h2>Xulosa</h2>
+
+  <div class="overall-summary">
+    <p>
+      O‘zbekistonning aholi daromadini oshirish va bandlikni ta’minlash yo‘lida amalga oshirilayotgan strategik choralar sezilarli natija bermoqda. Mahalliy sanoatni rivojlantirish, agroklasterlar va kooperatsiyalarni joriy etish, startap va IT ekotizimlarini qo‘llab-quvvatlash, kasb-hunar markazlari orqali qayta tayyorlash — bularning barchasi bandlikni oshirish va daromadlarni barqarorlashtirishga xizmat qiladi. 2024–2030 yillar rejasi asosida tizimli yondashuv, innovatsiyalarni tatbiq etish va eksport imkoniyatlarini kengaytirish orqali mamlakat iqtisodiy salohiyatini oshirish mumkin. Shu bilan birga, har bir fuqaro uchun yangi imkoniyatlar yaratiladi, ishchi kuchining malakasi oshadi va mahalliy sanoat raqobatbardosh bo‘ladi.
+    </p>
+  </div>
+
+  <div class="references">
+    <h3>Foydalanilgan adabiyotlar</h3>
+    <ul>
+      <li>O‘zbekiston Respublikasi Prezidenti huzuridagi Strategik va Hududiy rivojlanish agentligi: “Sanoatlashtirish strategiyasi – 2030” (2022)</li>
+      <li>O‘zbekiston Respublikasi Mehnat va aholini ijtimoiy himoya qilish vazirligi: “Aholi bandligini ta’minlash dasturi 2022–2026”</li>
+      <li>“Raqamli O‘zbekiston – 2030” Davlat dasturi</li>
+      <li>Qishloq xo‘jaligini rivojlantirish bo‘yicha Milliy strategiya, 2023 yil</li>
+      <li>IT Park O‘zbekiston: Startaplar va innovatsion ekotizim hisobotlari, 2023</li>
+    </ul>
+  </div>
+</section>
+
+
+      <footer class="site-footer">
+        <small>© 2025 — Mustaqil Ish. Tasvirlar: stock / заменить своими.</small>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
